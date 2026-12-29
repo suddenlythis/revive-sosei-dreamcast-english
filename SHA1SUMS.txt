@@ -1,0 +1,13 @@
+Revive... Sosei (Dreamcast) - English translation v1.0 - SHA-1 checksums
+
+The release download
+34d296b82557b60ab4aa2a238fc51d3760d0da72  ReviveSosei-EN-v1.0.zip
+
+Files inside the zip
+02dc7804d75c8d6ce0886a5d1f07648385a5271c  ReviveSosei-EN-v1.0.xdelta
+
+Your original files
+b325f2595735c63b7feb3d088d2058c29b90add2  Revive... - Sosei (Japan) (Track 3).bin
+
+After patching
+3faa99f34072997841453ec205143f38068ac6db  Revive... - Sosei (English) (Track 3).bin
